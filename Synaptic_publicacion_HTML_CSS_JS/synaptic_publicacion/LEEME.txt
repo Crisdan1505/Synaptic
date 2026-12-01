@@ -1,0 +1,16 @@
+SYNAPTIC — Publicación digital
+
+Archivos:
+- index.html: estructura y contenido.
+- styles.css: diseño, colores y adaptación a móvil.
+- script.js: menú móvil, año automático y animaciones de entrada.
+
+Cómo abrir:
+1. Descomprime la carpeta.
+2. Abre index.html en tu navegador, o abre la carpeta en Visual Studio Code.
+3. Si usas VS Code, puedes instalar la extensión Live Server y abrir index.html con ella.
+
+Personalización:
+- Cambia el correo de demostración hola@synaptic.dev en index.html por un contacto que quieras mostrar.
+- Cambia el texto, servicios y colores directamente en los archivos.
+- El correo y el nombre de marca son datos ficticios/de demostración.
